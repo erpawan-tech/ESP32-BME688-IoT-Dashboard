@@ -1,2 +1,41 @@
-# ESP32-Environmental-Monitoring-System-
-An IoT-based environmental monitoring system built using ESP32 that collects real-time data from multiple sensors, including temperature, humidity, pressure, gas resistance, air quality, and distance, and visualizes the data through a responsive web dashboard.
+# ESP32 Environmental Monitoring System
+
+## Overview
+This project is an IoT-based environmental monitoring system developed using the ESP32. It collects real-time data from multiple sensors and displays it on the Foresight IoT Dashboard over Wi-Fi.
+
+## Features
+- Real-time Temperature Monitoring
+- Humidity Monitoring
+- Atmospheric Pressure Monitoring
+- Gas Resistance Measurement
+- Air Quality (AQI)
+- Ultrasonic Distance Measurement
+- Live IoT Dashboard
+- Battery Status Monitoring
+
+## Hardware Components
+- ESP32 Development Board
+- BME688 Environmental Sensor
+- MPU6050 Accelerometer & Gyroscope
+- HC-SR04 Ultrasonic Sensor
+
+## Software
+- Arduino IDE
+- Embedded C/C++
+- Foresight IoT Dashboard
+
+## Project Images
+
+### Circuit Diagram
+
+### Dashboard
+
+### Hardware Prototype
+
+## Future Improvements
+- Cloud Data Logging
+- AI-based Anomaly Detection
+- Mobile Application
+
+## Author
+**Pawan Singh**
