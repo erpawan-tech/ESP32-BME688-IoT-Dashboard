@@ -42,3 +42,7 @@ Project description only: the firmware, wiring diagram and photos are not in thi
 ## Possible extensions
 
 Cloud data logging, anomaly detection on the sensor data, a mobile app.
+
+## License
+
+[MIT](LICENSE) (c) 2026 Pawan Singh.
