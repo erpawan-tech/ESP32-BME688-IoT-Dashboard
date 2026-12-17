@@ -1,41 +1,44 @@
-# ESP32 Environmental Monitoring System
+# ESP32 BME688 IoT Monitoring Dashboard
 
-## Overview
-This project is an IoT-based environmental monitoring system developed using the ESP32. It collects real-time data from multiple sensors and displays it on the Foresight IoT Dashboard over Wi-Fi.
+An ESP32 sensor node that measures **temperature, humidity, pressure, gas resistance and air quality (BME688)**, **motion (MPU6050)** and **distance (HC-SR04)**, and shows the readings live on the **Foresight IoT Dashboard** over Wi-Fi, together with the battery status.
 
-## Features
-- Real-time Temperature Monitoring
-- Humidity Monitoring
-- Atmospheric Pressure Monitoring
-- Gas Resistance Measurement
-- Air Quality (AQI)
-- Ultrasonic Distance Measurement
-- Live IoT Dashboard
-- Battery Status Monitoring
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino_IDE-00878F?style=flat&logo=arduino&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 
-## Hardware Components
-- ESP32 Development Board
-- BME688 Environmental Sensor
-- MPU6050 Accelerometer & Gyroscope
-- HC-SR04 Ultrasonic Sensor
+> For the long-term air-quality study (CO, CO2, PM1/2.5/10 logged 24x7 for 8 days, with analysis), see **[ESP32-Environmental-Monitoring-System](https://github.com/erpawan-tech/ESP32-Environmental-Monitoring-System)**.
+
+## How it works
+
+```
+BME688 (I2C) ─┐
+MPU6050 (I2C) ─┼──> ESP32 ──Wi-Fi──> Foresight IoT Dashboard (live view)
+HC-SR04 ───────┘      └── battery voltage
+```
+
+| Sensor | Measures |
+|---|---|
+| BME688 | temperature, humidity, pressure, gas resistance, air-quality index |
+| MPU6050 | acceleration and rotation (6-axis) |
+| HC-SR04 | distance (ultrasonic) |
+
+## Hardware
+
+- ESP32 development board
+- BME688 environmental sensor
+- MPU6050 accelerometer / gyroscope
+- HC-SR04 ultrasonic sensor
+- Battery supply with voltage monitoring
 
 ## Software
-- Arduino IDE
-- Embedded C/C++
-- Foresight IoT Dashboard
 
-## Project Images
+- Arduino IDE, C/C++ firmware
+- Foresight IoT Dashboard for the live display
 
-### Circuit Diagram
+## Status
 
-### Dashboard
+Project description only: the firmware, wiring diagram and photos are not in this repository yet.
 
-### Hardware Prototype
+## Possible extensions
 
-## Future Improvements
-- Cloud Data Logging
-- AI-based Anomaly Detection
-- Mobile Application
-
-## Author
-**Pawan Singh**
+Cloud data logging, anomaly detection on the sensor data, a mobile app.
